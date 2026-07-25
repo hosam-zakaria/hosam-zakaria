@@ -2,15 +2,10 @@
 <h3 align="center">Software Engineering Student</h3>
 
 - 🔭 I’m currently working on **Software Engineering Internship @ EFG Holding**
-
-- 🌱 I’m currently learning **.NET, ASP.NET Core, Clean Architecture**
-
 - 🔭 I’m currently working on **Coordinator Data @ EYouth**
-
 - 🤝 Problem Solving Coach & Instructor **@ ICPC Thebes Community**
-
+- 🌱 I’m currently learning **.NET, ASP.NET Core, Clean Architecture**
 - 💬 Ask me about **Competitive Programming, C++, Java, Backend Development**
-
 - 📫 How to reach me **hossamzakaria61@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
