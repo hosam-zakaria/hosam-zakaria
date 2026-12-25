@@ -1,20 +1,13 @@
-<h1 align="center">Hi 👋, I'm Hosam Zakaria</h1>
+# Hi 👋, I'm Hosam Zakaria
 
-<h3 align="center">Software Engineering Student</h3>
+### Software Engineering Student
 
-
-
-- 🔭 I’m currently working on **Software Engineering Internship @ EFG Holding**
-
-- 🔭 I’m currently working on **Coordinator Data @ EYouth**
-
-- 🤝 Problem Solving Coach & Instructor **@ ICPC Thebes Community**
-
-- 🌱 I’m currently learning **.NET, ASP.NET Core, Clean Architecture**
-
-- 💬 Ask me about **Competitive Programming, C++, Java, Backend Development**
-
-- 📫 How to reach me **hossamzakaria61@gmail.com**
+- 💼 Ex-SWE Intern @**EFG Holding**
+- 👥 Vice Head @**ICPC Thebes Community**
+- 🏆 2× ECPC Finalist
+- 🌱 Currently learning **Java, Spring Boot & Backend Development**
+- 💬 Ask me about **Competitive Programming, C++, Java & Backend Development**
+- 📫 Reach me at **hossamzakaria61@gmail.com**
 
 
 
